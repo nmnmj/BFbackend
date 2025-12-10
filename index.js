@@ -27,7 +27,7 @@ app.get("/", (req, res) => {
 app.use("/public", express.static(path.join(__dirname, "public")));
 
 // API Routes
-app.use("/api/pdf", pdfRoutes);
+app.use("/", pdfRoutes);
 
 // Start server
 const PORT = 3000;
